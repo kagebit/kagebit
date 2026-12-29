@@ -43,7 +43,7 @@
 
 <!-- START_LATEST_REPOS -->
 
-<div align="center">  <a href="https://github.com/kagebit/selfhosted-n8n-ai-stack"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kagebit&repo=selfhosted-n8n-ai-stack&theme=vision-friendly-dark" alt="selfhosted-n8n-ai-stack" /></a><br/><br/></div>
+<div align="center">  <a href="https://github.com/kagebit/kage"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kagebit&repo=kage&theme=vision-friendly-dark" alt="kage" /></a><br/><br/>  <a href="https://github.com/kagebit/kageos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kagebit&repo=kageos&theme=vision-friendly-dark" alt="kageos" /></a><br/><br/>  <a href="https://github.com/kagebit/shell-dojo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kagebit&repo=shell-dojo&theme=vision-friendly-dark" alt="shell-dojo" /></a><br/><br/></div>
 <!-- END_LATEST_REPOS -->
 
 ---
